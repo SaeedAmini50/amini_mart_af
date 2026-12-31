@@ -3,6 +3,13 @@
 <!DOCTYPE html>
 <html lang="fa" >
   <head>
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W8J4ZRJD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -59,6 +66,7 @@
       <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
       <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
     <![endif]-->
+
   </head>
   <body>
     <!-- HEADER -->
@@ -68,13 +76,12 @@
         <div class="container">
           <ul class="header-links pull-left">
             <li>
-              <a href="#"><i class="fa fa-phone"></i> 0795609086 / 0711662970</a>
+              <a href="#"><i class="fa fa-phone"></i> 0795609086 هرات
+               </a>
             </li>
-         
-            <li>
-              <a href="#location"
-                ><i class="fa fa-map-marker"></i> هرات . اول جاده خواجه عبدالله انصاری </a
-              >
+          <li>
+              <a href="#"><i class="fa fa-phone"></i> 
+                 0711662970 کابل</a>
             </li>
           </ul>
           <ul class="header-links pull-right">
@@ -91,19 +98,7 @@
                 </div>
             </div>
             {% endif %}
-            
-            {% if user.is_authenticated %}
-            <li class="fa fa-user-o"><a href=""> {{ request.user }} :ایمیل شما</a></li>
-            <li>
-              <a href="{% url 'aminicar:profile' user_id=request.user.id %}"><i class="fa fa-user-o"></i>پروفایل شما</a>
-            </li>
-            {% else %}
-            <li ><a href="{% url 'aminicar:signup' %}"><i class="fa fa-user-o"></i>ثبت‌نام</a></li>
-            <li>
-              <a href="{% url 'aminicar:signin' %}"><i class="fa fa-user-o"></i>ورود</a>
-            </li>
-            {% endif %}
-          </ul>
+            </ul>
         </div>
       </div>
       <!-- /TOP HEADER -->
@@ -142,14 +137,7 @@
             <!-- ACCOUNT -->
             <div class="col-md-3 clearfix">
               <div class="header-ctn">
-                <!-- Wishlist -->
-                <div>
-                  <a href="#">
-                    <i class="fa fa-heart-o"></i> <span>علاقه‌مندی‌ها</span>
-                    <div class="qty">0</div>
-                  </a>
-                </div>
-                <!-- /Wishlist -->
+               
 
                 <!-- Cart -->
                 <div class="dropdown">
@@ -183,7 +171,7 @@
                       <h5>جمع کل: {{ total_price }} AFN</h5>
                     </div>
                     <div class="cart-btns">
-                      <a href="{%url 'product:checkout'%}">مشاهده سبد</a>
+                      <a href="">مشاهده سبد</a>
                       <a href="">تسویه حساب <i class="fa fa-arrow-circle-right"></i></a>
                     </div>
                   </div>
@@ -222,7 +210,7 @@
             <li><a href="#all">همه محصولات</a></li>
             <li><a href="#contact">تماس با ما</a></li>
             <li><a href="#location">موقعیت</a></li>
-            <li><a href="{%url 'aminicar:logout'%}">خروج</a></li>
+            <li><a href="{%url 'aminimart:logout'%}">خروج</a></li>
           </ul>
           <!-- /NAV -->
         </div>
@@ -250,12 +238,17 @@
                 <h3 class="footer-title"> نمایندگی کابل</h3> 
                
                 <ul class="footer-links">
-                  <li><a href="#"><i class="fa fa-map-marker"></i>چهارراهی پل سرخ، لب دریا، پهلوی حمام پنج‌ستاره</a></li>
-                  <li><a href="tel:795609086"><i class="fa fa-phone"></i>0795609086</a></li>
+                  <li><a href="#"><i class="fa fa-map-marker"></i>ادرس کابل 
+خوشحال خان
+چهار راهی شمع دست چپ 
+رو به روی پوهنتون تعلیم و تربیه 
+اخر سرک زیر امر خیل پلازا 
+مقابل مکتب ساحل کانوال</a></li>
+                  <li><a href="tel:711662970"><i class="fa fa-phone"></i>0711662970</a></li>
                   <li><a href="mailto:aminimart.af@gmail.com"><i class="fa fa-envelope-o"></i>aminimart.af@gmail.com</a></li>
                 
-                  <li><a href="https://www.facebook.com/share/12LwVQSC2qD/"><i class="fa fa-facebook"></i> Facebook</a></li>
-                  <li><a href="https://www.instagram.com/aminimart_af?igsh=YThtbHd4NzlhcXJu"><i class="fa fa-instagram"></i> Instagram</a></li>
+                  <li><a href="https://www.facebook.com/profile.php?id=61585870799603"><i class="fa fa-facebook"></i> Facebook</a></li>
+                  <li><a href="https://www.instagram.com/aminimart.af"><i class="fa fa-instagram"></i> Instagram</a></li>
                   <li><a href="#"><i class="fa fa-telegram"></i> Telegram (هوش مصنوعی)</a></li>
                
                 </ul>
@@ -269,8 +262,8 @@
                   <li><a href="#"><i class="fa fa-map-marker"></i>اول خیابان خواجه عبدالله انصاری</a></li>
                   <li><a href="tel:0796353722"><i class="fa fa-phone"></i>0796353722</a></li>
                   <li><a href="mailto:aminimart.af.herat@gmail.com"><i class="fa fa-envelope-o"></i>aminimart.af@gmail.com</a></li>                
-                  <li><a href="https://www.facebook.com"><i class="fa fa-facebook"></i> Facebook</a></li>
-                  <li><a href="https://www.instagram.com/aminimart_af"><i class="fa fa-instagram"></i> Instagram</a></li>
+                  <li><a href="https://www.facebook.com/profile.php?id=61585870799603"><i class="fa fa-facebook"></i> Facebook</a></li>
+                  <li><a href="https://www.instagram.com/aminimart.af"><i class="fa fa-instagram"></i> Instagram</a></li>
                   <li><a href="#"><i class="fa fa-telegram"></i> Telegram (به‌زودی)</a></li>
                 </ul>
               </div>
