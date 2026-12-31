@@ -23,7 +23,7 @@ def view_product(request):
         products = products.filter(size__icontains=size_filter)
     
     context['products'] = products
-    return render(request, 'aminicar/main/index.html', context)
+    return render(request, 'aminimart/main/index.html', context)
 
 
 
@@ -35,7 +35,7 @@ def product_detail(request, product_id):
     context['product'] = product
     # size به صورت خودکار از product در دسترس است
 
-    return render(request, 'aminicar/main/show_product.html', context)
+    return render(request, 'aminimart/main/show_product.html', context)
 
 def add_to_cart(request):
     
@@ -96,7 +96,7 @@ def checkout(request):
 
     messages.info(request, 'Please review your payment details.')
 
-    return render(request, 'aminicar/main/checkout.html', context)
+    return render(request, 'aminimart/main/checkout.html', context)
 
 
 

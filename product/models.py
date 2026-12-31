@@ -1,5 +1,5 @@
 from django.db import models
-from aminicar.models import Account
+from aminimart.models import Account
 
 from decimal import Decimal
 

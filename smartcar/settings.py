@@ -31,7 +31,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     # my apps
-    'aminicar',
+    'aminimart',
     'product'
     ]
 
@@ -71,7 +71,7 @@ TEMPLATES = [
 
 
 WSGI_APPLICATION = 'smartcar.wsgi.application'
-AUTH_USER_MODEL ='aminicar.Account'
+AUTH_USER_MODEL ='aminimart.Account'
 
 # Database
 # https://docs.djangoproject.com/en/5.0/ref/settings/#databases
