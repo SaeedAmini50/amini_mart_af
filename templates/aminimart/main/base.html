@@ -125,7 +125,10 @@
                 <form>
                   <select class="input-select">
                     <option value="0">همه دسته‌ها</option>
-                   
+                   <option value="0">یخچال</option>
+                   <option value="0"> لباسشویی</option>
+                   <option value="0">تلویزیون </option>
+                      <option value="0">محصولات فرعی  </option>
                   </select>
                   <input class="input" placeholder="جستجو کنید" />
                   <button class="search-btn">جستجو</button>
@@ -204,13 +207,14 @@
           <!-- NAV -->
           <ul class="main-nav nav navbar-nav">
             <li><a href="{%url 'product:products'%}">خانه</a></li>
-            <li><a href="#Company-name">درباره ما</a></li>
-            <li><a href="#products">محصولات</a></li>
+        
+            <li><a href="#products">یخچال</a></li>
+            <li><a href="#products">لباسشویی</a></li>
+            <li><a href="#products">تلویزیون</a></li>
+            <li><a href="#all">محصولات فرعی</a></li>
             <li><a href="#Choose">چرا ما</a></li>
-            <li><a href="#all">همه محصولات</a></li>
             <li><a href="#contact">تماس با ما</a></li>
-            <li><a href="#location">موقعیت</a></li>
-            <li><a href="{%url 'aminimart:logout'%}">خروج</a></li>
+            <li><a href="#Company-name">درباره ما</a></li>
           </ul>
           <!-- /NAV -->
         </div>
