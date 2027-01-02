@@ -22,28 +22,6 @@ def indexAdmin (requset):
 
 
 
-def H2630035505 (requset):
-    return render(requset,'aminimart/product/2630035505/2630035505.html')
-
-
-def H319102H000 (requset):
-    return render(requset,'aminimart/product/319102H000/319102H000.html')
-
-def H2351025250 (requset):
-    return render(requset,'aminimart/product/2351025250/2351025250.html')
-
-def H311121R000 (requset):
-    return render(requset,'aminimart/product/311121R000/311121R000.html')
-
-def H273012B010 (requset):
-    return render(requset,'aminimart/product/273012B010/273012B010.html')
-
-def  H3C10028164 (requset):
-    return render(requset,'aminimart/product/3C10028164/3C10028164.html')
-
-
-
-
 def errorpage (requset):
     return render(requset,'aminimart/form/errorpage.html')
 
